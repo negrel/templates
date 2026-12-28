@@ -1,6 +1,4 @@
 {
-  description = "$DESCRIPTION";
-
   inputs = {
     flake-utils.url = "github:numtide/flake-utils";
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
@@ -24,6 +22,7 @@
           lib = pkgs.lib;
         in
         {
+          formatter = nixpkgs.legacyPackages.${system}.nixfmt-tree;
           devShells = {
             default = pkgs.mkShell {
               buildInputs = with pkgs; [ ];
