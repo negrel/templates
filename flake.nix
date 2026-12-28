@@ -36,11 +36,6 @@
             description = "A simple Nix flake";
             envVars = commonEnvVars;
           };
-          deno = {
-            path = ./deno;
-            description = "A simple Deno project";
-            envVars = commonEnvVars;
-          };
           flake = default;
           go = {
             path = ./go;
